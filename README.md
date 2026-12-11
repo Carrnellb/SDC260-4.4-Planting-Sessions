@@ -1,9 +1,9 @@
 # Evergreen Nursery – Planting Sessions
 
-**Course:** SDC260 Web Interface Design, ECPI University
-**Assignment:** 4.4 Guided Practice – Planting Sessions
-**Developer:** Carrnell Baskerville
-**Live site:** https://carrnellb.github.io/SDC260-4.4-Planting-Sessions/
+- **Course:** SDC260 Web Interface Design, ECPI University
+- **Assignment:** 4.4 Guided Practice – Planting Sessions
+- **Developer:** Carrnell Baskerville
+- **Live site:** https://carrnellb.github.io/SDC260-4.4-Planting-Sessions/
 
 ## What it does
 An online plant storefront for the fictional Evergreen Nursery. Visitors browse indoor and outdoor plants, add them to a slide-out shopping cart, change quantities with + and − buttons, and check out with a purchase confirmation.
